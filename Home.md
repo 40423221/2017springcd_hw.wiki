@@ -1,4 +1,4 @@
-Welcome to the 2017springcd_hw wiki!
+Welcome to the japari park
 
 ![](https://i.imgur.com/M49v0Kcl.jpg)
 
